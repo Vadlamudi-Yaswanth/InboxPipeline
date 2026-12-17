@@ -1,0 +1,1 @@
+console.info("Worker scaffold ready; no jobs registered yet.");
